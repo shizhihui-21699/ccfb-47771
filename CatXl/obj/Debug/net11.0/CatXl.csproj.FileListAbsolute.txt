@@ -1,0 +1,17 @@
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/bin/Debug/net11.0/CatXl
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/bin/Debug/net11.0/CatXl.deps.json
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/bin/Debug/net11.0/CatXl.runtimeconfig.json
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/bin/Debug/net11.0/CatXl.runtimeconfig.dev.json
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/bin/Debug/net11.0/CatXl.dll
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/bin/Debug/net11.0/CatXl.pdb
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/obj/Debug/net11.0/CatXl.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/obj/Debug/net11.0/CatXl.AssemblyInfoInputs.cache
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/obj/Debug/net11.0/CatXl.AssemblyInfo.cs
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/obj/Debug/net11.0/CatXl.csproj.CoreCompileInputs.cache
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/obj/Debug/net11.0/CatXl.sourcelink.json
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/obj/Debug/net11.0/CatXl.dll
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/obj/Debug/net11.0/refint/CatXl.dll
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/obj/Debug/net11.0/CatXl.pdb
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/obj/Debug/net11.0/CatXl.genruntimeconfig.cache
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/obj/Debug/net11.0/ref/CatXl.dll
+/Users/shizhihui/ccfb/runs/47771/workspace/CatXl/obj/Debug/net11.0/CatXl.csproj.Up2Date
